@@ -1,6 +1,6 @@
 {
   "name": "@bitfinex/bfx-facs-auth-google",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "private": false,
   "description": "Bitfinex Google Oauth Facility",
   "author": {
@@ -12,7 +12,7 @@
     "oath"
   ],
   "dependencies": {
-    "@bitfinex/bfx-facs-db-sqlite": "git+https://github.com/bitfinexcom/bfx-facs-db-sqlite.git#v2.0.0",
+    "@bitfinex/bfx-facs-db-sqlite": "git+https://github.com/bitfinexcom/bfx-facs-db-sqlite.git#v1.0.0",
     "@bitfinex/lib-js-util-base": "git+https://github.com/bitfinexcom/lib-js-util-base.git#v3.0.0",
     "async": "^3.2.6",
     "googleapis": "^189.0.0"
